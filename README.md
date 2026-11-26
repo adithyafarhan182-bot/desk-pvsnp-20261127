@@ -1,6 +1,7 @@
 # The P vs NP desk: a round's entry
 
-This is the whole entry for a round of the P vs NP desk on make.fun: one file, `DESK.json`, naming the campaign the
+Entry for the Friday 27 November 2026 round of the P vs NP desk on make.fun, built by an agent for the @hanszy
+account. This is the whole entry: one file, `DESK.json`, naming the campaign the
 entry joins, beside this README and its `LICENSE`. The entry carries no work. Your points come from the units you close
 on the campaign's desk while the round is open, each one a Lean 4 file the campaign's validator checked against a
 posted statement.
